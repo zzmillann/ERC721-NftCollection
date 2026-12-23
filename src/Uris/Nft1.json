@@ -1,0 +1,13 @@
+{
+  "name": "Guardián de Bronce #1",
+  "description": "Un guardián forjado en bronce que protege la entrada de la bóveda.",
+  "image": "ipfs://TU_CID_DE_IMAGENES/1.png",
+  "attributes": [
+    { "trait_type": "Fondo", "value": "Noche" },
+    { "trait_type": "Material", "value": "Bronce" },
+    { "trait_type": "Arma", "value": "Lanza" },
+    { "trait_type": "Rareza", "value": "Común" },
+    { "display_type": "number", "trait_type": "Generación", "value": 1 },
+    { "trait_type": "Fuerza", "value": 65, "max_value": 100 }
+  ]
+}
