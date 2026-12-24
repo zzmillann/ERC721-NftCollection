@@ -1,7 +1,7 @@
 {
   "name": "Guardián de Bronce #1",
   "description": "Un guardián forjado en bronce que protege la entrada de la bóveda.",
-  "image": "ipfs://TU_CID_DE_IMAGENES/1.png",
+  "image": "ipfs://bafybeihyn42q7gt3wrft5qk4ilijeqni6yxpu4kceqwpydiwkyjyuvadnu/1.png",
   "attributes": [
     { "trait_type": "Fondo", "value": "Noche" },
     { "trait_type": "Material", "value": "Bronce" },
