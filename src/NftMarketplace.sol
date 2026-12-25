@@ -7,16 +7,17 @@ import "../lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol";
 import "../lib/openzeppelin-contracts/contracts/access/Ownable.sol";
 contract NftMarketplace is ERC721, Ownable {
 
-uint256 currentCounterId;
-uint256 totalSupply;
+uint256 public currentCounterId;
+uint256 public totalSupply;
+string  public baseUri;
 
 
 
 
-
-constructor (string memory name_ , string memory symbol_) ERC721( name_ ,  symbol_) Ownable(msg.sender){
+constructor (string memory name_ , string memory symbol_, string memory baseUri_) ERC721( name_ ,  symbol_) Ownable(msg.sender){
 
 totalSupply = 100;
+baseUri = baseUri_;
 
 }
 
@@ -30,5 +31,10 @@ function mint (address to_ ) external onlyOwner {
     currentCounterId += 1;
 }
 
+
+
+   function _baseURI() internal view override virtual returns (string memory) {
+        return baseUri;
+    }
 }
 
