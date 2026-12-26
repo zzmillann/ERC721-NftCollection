@@ -1,7 +1,7 @@
 {
-  "name": "Guardián de Oro #2",
+  "name": "Guardián de Oro #1",
   "description": "El guardián más antiguo de la bóveda, cubierto con una armadura de oro.",
-  "image": "ipfs://bafybeigfd5p6hlp3vjt6b7xc2v4y3gtsfoknrhoccogy7wx3kt4igiawo4/2.png",
+  "image": "ipfs://bafybeigfd5p6hlp3vjt6b7xc2v4y3gtsfoknrhoccogy7wx3kt4igiawo4/1.png",
   "attributes": [
     { "trait_type": "Fondo", "value": "Amanecer" },
     { "trait_type": "Material", "value": "Oro" },
