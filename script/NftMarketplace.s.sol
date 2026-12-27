@@ -15,7 +15,7 @@ contract DeployNftMarketplace  is Script {
 
         string memory name_ = "Blockchain Accelerator NFT";
         string  memory symbol_ = "BAM";
-        string memory baseUri_ = "ipfs://bafybeiflnietr6hb734nxg2dnrb6k4m26ixfz4d3bednkuqtahokzoocje/"; 
+        string memory baseUri_ = "ipfs://bafybeiha2f3usdaamdm2dwhmvqicsoydbuydsgmc2vp67botd7rfi62qpm/"; 
 
         NftMarketplace nftmark = new NftMarketplace(name_ , symbol_ , baseUri_);
 

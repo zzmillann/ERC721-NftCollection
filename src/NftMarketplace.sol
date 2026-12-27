@@ -3,8 +3,8 @@
 pragma solidity ^0.8.24;
 
 
-import "../lib/openzeppelin-contracts/contracts/token/ERC721/ERC721.sol";
-import "../lib/openzeppelin-contracts/contracts/access/Ownable.sol";
+import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
+import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
 import {Strings} from "@openzeppelin/contracts/utils/Strings.sol";
 
 contract NftMarketplace is ERC721, Ownable {
@@ -14,6 +14,8 @@ using Strings for uint256;
 uint256 public currentCounterId;
 uint256 public totalSupply;
 string  public baseUri;
+
+event NftMinted(address indexed to, uint256 indexed tokenId);
 
 
 
@@ -30,9 +32,13 @@ function mint (address to_ ) external onlyOwner {
 
     require (currentCounterId  < totalSupply , "Limit tokens NFT ");
 
-    _safeMint(to_, currentCounterId);
+    uint256 id = currentCounterId;
 
     currentCounterId += 1;
+
+    _safeMint(to_, id);
+
+    emit NftMinted(to_, id);
 }
 
 
